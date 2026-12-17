@@ -1,4 +1,4 @@
-**Typhoon Reflection** is a C++ library for reflection and serialization of builtin types, structures, objects and std containers.
+**Typhoon Reflection** is a C++ 20+ library for reflection and serialization of builtin types, structures, objects and std containers.
 
 # Features
 * Reflection and serialization of
@@ -16,22 +16,17 @@
 * No RTTI
 
 # Requirements
-* C++ 17 comformant compiler
+* C++ 20 comformant compiler
 
 # INSTALLATION
 * Clone the repository to a local folder
   git clone https://github.com/StefanoLanza/Reflection.git
-* Reflection uses [Premake](https://premake.github.io/) to generate projects for Windows, Linux and MacOS. 
+* Reflection uses [Premake](https://premake.github.io/) to generate projects for Windows and Linux.
 * On Windows
-  * Run ```premake5.exe vsXXXX --with-tests --with-examples``` to generate a Visual Studio XXXX (either vs2017 or 2019) solution
-  * Open build/vs2019/Typhoon-Reflection.sln
+  * Run ```premake5.exe vsXXXX --with-tests --with-examples``` to generate a Visual Studio XXXX (e.g. vs2022) solution
+  * Open build/vs2022/Reflection.sln
   * Select a build configuration (Release, Debug, Win32, x64)
   * Build and run the examples and the UnitTest project
-* On MacOS
-  * Run ```premake xcode4 --with-tests --with-examples``` to generate an XCode workspace
-  * Open build/xcode4/Typhoon-Reflection.xcworkspace
-  * Select a scheme under Product/Scheme/
-  * Build and run the examples and the UnitTest scheme
 * On Linux
   * Run ```premake gmake -cc=gcc --with-tests --with-examples``` to generate GNU makefiles
   * cd build/gmake
