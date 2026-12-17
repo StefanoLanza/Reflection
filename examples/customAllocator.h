@@ -1,5 +1,6 @@
 #include <core/allocator.h>
 #include <cstdlib>
+#include <limits>
 #include <new>
 
 class CustomAllocator final : public Typhoon::HeapAllocator {

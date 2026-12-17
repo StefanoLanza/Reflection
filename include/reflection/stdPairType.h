@@ -25,7 +25,7 @@ struct autoRegisterHelper<std::pair<first_type, second_type>> {
 		const char* typeName = buildTemplateTypeName(innerTypeNames, "std::pair<", ">", *context.scopedAllocator);
 
 		auto type = context.scopedAllocator->make<StructType>(typeName, typeId_v<PairType>, sizeof(PairType), alignof(PairType), nullptr,
-		                                                      buildTraits<PairType>, buildMethodTable<PairType>(), *context.arenaAllocator);
+		                                                      buildTraits<PairType>(), buildMethodTable<PairType>(), *context.arenaAllocator);
 		type->addProperty(ClassUtil<PairType>::makeProperty("first", &PairType::first, context));
 		type->addProperty(ClassUtil<PairType>::makeProperty("second", &PairType::second, context));
 		return type;
