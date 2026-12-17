@@ -4,7 +4,7 @@
 
 #include "context.h"
 #include "type.h"
-#include <core/arenaVector.h>
+#include <core/vector.h>
 #include <core/uncopyable.h>
 
 #include <cassert>
@@ -41,7 +41,7 @@ public:
 	}
 
 private:
-	ArenaVector<const Type*> types;
+	Vector<const Type*> types;
 	Namespace*               globalNamespace;
 };
 

@@ -5,7 +5,7 @@
 #include "dataPtr.h"
 #include "flags.h"
 #include "semantics.h"
-#include <core/arenaVector.h>
+#include <core/vector.h>
 
 #include <cstdint>
 #include <functional>
@@ -47,7 +47,7 @@ private:
 	const Type*                   valueType;
 	Flags                         flags;
 	Semantic                      semantic;
-	ArenaVector<const Attribute*> attributes;
+	Vector<const Attribute*> attributes;
 };
 
 template <class T>

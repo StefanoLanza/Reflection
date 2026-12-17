@@ -2,7 +2,7 @@
 
 #include "property.h"
 #include "type.h"
-#include <core/arenaVector.h>
+#include <core/vector.h>
 
 #include <span>
 
@@ -21,7 +21,7 @@ public:
 
 private:
 	const StructType*     parentType;
-	ArenaVector<Property> properties;
+	Vector<Property> properties;
 };
 
 } // namespace Typhoon::Reflection

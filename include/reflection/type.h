@@ -1,7 +1,7 @@
 #pragma once
 
 #include "dataPtr.h"
-#include <core/arenaVector.h>
+#include <core/vector.h>
 #include <core/typeId.h>
 #include <core/uncopyable.h>
 
@@ -217,7 +217,7 @@ private:
 	CustomWriter                  customWriter;
 	CustomReader                  customReader;
 	CustomCloner                  customCloner;
-	ArenaVector<const Attribute*> attributes;
+	Vector<const Attribute*> attributes;
 };
 
 } // namespace Typhoon::Reflection

@@ -2,7 +2,7 @@
 
 #include "config.h"
 
-#include <core/arenaVector.h>
+#include <core/vector.h>
 
 #include <cstddef> // size_t
 #include <span>
@@ -29,8 +29,8 @@ public:
 
 private:
 	const char*              name;
-	ArenaVector<Namespace*>  nestedNamespaces;
-	ArenaVector<const Type*> types;
+	Vector<Namespace*>  nestedNamespaces;
+	Vector<const Type*> types;
 };
 
 } // namespace Typhoon::Reflection
